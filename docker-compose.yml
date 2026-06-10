@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # Laravel API Application
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: farmasi-app
+    restart: always
+    ports:
+      - "8000:80" # Maps port 8000 on the host to port 80 inside the container
+    volumes:
+      - .env:/var/www/html/.env
+      - farmasi-storage:/var/www/html/storage
+    depends_on:
+      - db
+    networks:
+      - farmasi-network
+
+  # MySQL Database
+  db:
+    image: mysql:8.0
+    container_name: farmasi-db
+    restart: always
+    environment:
+      MYSQL_DATABASE: farmasi
+      MYSQL_ROOT_PASSWORD: secret_password_db_vps # Ganti dengan password database Anda
+    volumes:
+      - farmasi-db-data:/var/lib/mysql
+    ports:
+      - "3306:3306"
+    networks:
+      - farmasi-network
+
+networks:
+  farmasi-network:
+    driver: bridge
+
+volumes:
+  farmasi-storage:
+  farmasi-db-data:

@@ -1,0 +1,673 @@
+{
+	"info": {
+		"_postman_id": "api-pengambilan-obat",
+		"name": "API Pengambilan Obat",
+		"description": "Collection untuk testing API Pengambilan Obat",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Jenis Obat",
+			"item": [
+				{
+					"name": "Get All Jenis Obat",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/jenis-obat",
+							"host": ["{{base_url}}"],
+							"path": ["api", "jenis-obat"]
+						}
+					}
+				},
+				{
+					"name": "Create Jenis Obat",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"JENIS_OBAT\": \"Tablet\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/jenis-obat",
+							"host": ["{{base_url}}"],
+							"path": ["api", "jenis-obat"]
+						}
+					}
+				},
+				{
+					"name": "Get Jenis Obat by ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/jenis-obat/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "jenis-obat", "1"]
+						}
+					}
+				},
+				{
+					"name": "Update Jenis Obat",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"JENIS_OBAT\": \"Kapsul\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/jenis-obat/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "jenis-obat", "1"]
+						}
+					}
+				},
+				{
+					"name": "Delete Jenis Obat",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/jenis-obat/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "jenis-obat", "1"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Obat",
+			"item": [
+				{
+					"name": "Get All Obat",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/obat",
+							"host": ["{{base_url}}"],
+							"path": ["api", "obat"]
+						}
+					}
+				},
+				{
+					"name": "Create Obat",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"ID_JENIS_OBAT\": 1,\n    \"NAMA_OBAT\": \"Paracetamol 500mg\",\n    \"STOK\": 100,\n    \"EXPIRED_DATE\": \"2025-12-31\",\n    \"HARGA_JUAL\": 5000,\n    \"HARGA_BELI\": 3000\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/obat",
+							"host": ["{{base_url}}"],
+							"path": ["api", "obat"]
+						}
+					}
+				},
+				{
+					"name": "Get Obat by ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/obat/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "obat", "1"]
+						}
+					}
+				},
+				{
+					"name": "Update Obat",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"NAMA_OBAT\": \"Paracetamol 500mg Updated\",\n    \"STOK\": 150,\n    \"HARGA_JUAL\": 5500\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/obat/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "obat", "1"]
+						}
+					}
+				},
+				{
+					"name": "Delete Obat",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/obat/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "obat", "1"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "E-Resep",
+			"item": [
+				{
+					"name": "Get All E-Resep",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/e-resep",
+							"host": ["{{base_url}}"],
+							"path": ["api", "e-resep"]
+						}
+					}
+				},
+				{
+					"name": "Get E-Resep by Dokter",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/e-resep?ID_DOKTER=1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "e-resep"],
+							"query": [
+								{
+									"key": "ID_DOKTER",
+									"value": "1"
+								}
+							]
+						}
+					}
+				},
+				{
+					"name": "Get E-Resep by Status",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/e-resep?STATUS_RESEP=AKTIF",
+							"host": ["{{base_url}}"],
+							"path": ["api", "e-resep"],
+							"query": [
+								{
+									"key": "STATUS_RESEP",
+									"value": "AKTIF"
+								}
+							]
+						}
+					}
+				},
+				{
+					"name": "Get E-Resep by Pasien",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/e-resep?ID_PASIEN=100",
+							"host": ["{{base_url}}"],
+							"path": ["api", "e-resep"],
+							"query": [
+								{
+									"key": "ID_PASIEN",
+									"value": "100"
+								}
+							]
+						}
+					}
+				},
+				{
+					"name": "Create E-Resep (JSON)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"ID_ANTRIAN\": 1,\n    \"ID_RM\": 12345,\n    \"ID_DOKTER\": 1,\n    \"ID_PASIEN\": 100,\n    \"CATATAN_TAMBAHAN\": \"Diminum 3x sehari setelah makan\",\n    \"STATUS_RESEP\": \"AKTIF\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/e-resep",
+							"host": ["{{base_url}}"],
+							"path": ["api", "e-resep"]
+						}
+					}
+				},
+				{
+					"name": "Create E-Resep (with Photo)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "ID_ANTRIAN",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "ID_RM",
+									"value": "12345",
+									"type": "text"
+								},
+								{
+									"key": "ID_DOKTER",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "ID_PASIEN",
+									"value": "100",
+									"type": "text"
+								},
+								{
+									"key": "CATATAN_TAMBAHAN",
+									"value": "Diminum 3x sehari setelah makan",
+									"type": "text"
+								},
+								{
+									"key": "STATUS_RESEP",
+									"value": "AKTIF",
+									"type": "text"
+								},
+								{
+									"key": "FOTO",
+									"type": "file",
+									"src": []
+								}
+							]
+						},
+						"url": {
+							"raw": "{{base_url}}/api/e-resep",
+							"host": ["{{base_url}}"],
+							"path": ["api", "e-resep"]
+						}
+					}
+				},
+				{
+					"name": "Get E-Resep by ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/e-resep/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "e-resep", "1"]
+						}
+					}
+				},
+				{
+					"name": "Update E-Resep",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"CATATAN_TAMBAHAN\": \"Diminum 2x sehari setelah makan\",\n    \"STATUS_RESEP\": \"SELESAI\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/e-resep/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "e-resep", "1"]
+						}
+					}
+				},
+				{
+					"name": "Delete E-Resep",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/e-resep/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "e-resep", "1"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Antrian Pengambilan Obat",
+			"item": [
+				{
+					"name": "Get All Antrian",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/antrian-pengambilan-obat",
+							"host": ["{{base_url}}"],
+							"path": ["api", "antrian-pengambilan-obat"]
+						}
+					}
+				},
+				{
+					"name": "Create Antrian",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"ID_RESEP\": 1,\n    \"NOMOR_ANTRIAN\": \"A001\",\n    \"STATUS\": \"MENUNGGU\",\n    \"ID_DOKTER\": 1\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/antrian-pengambilan-obat",
+							"host": ["{{base_url}}"],
+							"path": ["api", "antrian-pengambilan-obat"]
+						}
+					}
+				},
+				{
+					"name": "Get Antrian by ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/antrian-pengambilan-obat/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "antrian-pengambilan-obat", "1"]
+						}
+					}
+				},
+				{
+					"name": "Update Antrian",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"STATUS\": \"SELESAI\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/antrian-pengambilan-obat/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "antrian-pengambilan-obat", "1"]
+						}
+					}
+				},
+				{
+					"name": "Delete Antrian",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/antrian-pengambilan-obat/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "antrian-pengambilan-obat", "1"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Detail Pengambilan Antrian",
+			"item": [
+				{
+					"name": "Get All Detail",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/detail-pengambilan-antrian",
+							"host": ["{{base_url}}"],
+							"path": ["api", "detail-pengambilan-antrian"]
+						}
+					}
+				},
+				{
+					"name": "Create Detail",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"ID_ANTRIAN\": 1,\n    \"ID_OBAT\": 1\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/detail-pengambilan-antrian",
+							"host": ["{{base_url}}"],
+							"path": ["api", "detail-pengambilan-antrian"]
+						}
+					}
+				},
+				{
+					"name": "Get Detail by ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/detail-pengambilan-antrian/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "detail-pengambilan-antrian", "1"]
+						}
+					}
+				},
+				{
+					"name": "Update Detail",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"ID_OBAT\": 2\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/detail-pengambilan-antrian/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "detail-pengambilan-antrian", "1"]
+						}
+					}
+				},
+				{
+					"name": "Delete Detail",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/detail-pengambilan-antrian/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "detail-pengambilan-antrian", "1"]
+						}
+					}
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://127.0.0.1:8000",
+			"type": "string"
+		}
+	]
+}
